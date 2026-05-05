@@ -1,0 +1,35 @@
+{
+  "expo": {
+    "name": "CalendarApp",
+    "slug": "CalendarApp",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/calendar x icon.png",  
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/X splash icon.png",  
+      "resizeMode": "contain",
+      "backgroundColor": "#000000"
+    },
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/x adaptive icon 2.png",  
+        "backgroundColor": "#000000"
+      },
+      "edgeToEdgeEnabled": true,
+      "package": "com.syed6667.CalendarApp"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"  
+    },
+    "extra": {
+      "eas": {
+        "projectId": "9fcf0ec6-8597-48fe-9839-e5bc8ed978bd"
+      }
+    }
+  }
+}
